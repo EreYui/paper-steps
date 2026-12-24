@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文分步讲解"
+  short_description: "根据用途制作原图分步讲解的 HTML 或静态可编辑的答辩 PPT"
+  default_prompt: "用 $paper-steps 把这篇论文做成组会讲解，按讲解顺序突出图中关键区域。"
